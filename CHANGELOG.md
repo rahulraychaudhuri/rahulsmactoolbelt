@@ -4,6 +4,11 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.11.0 — 2026-12-31
+
+- On a new MacBook, Speaker EQ starts on MacBook Pro Custom (Recommended). On a new desktop
+  Mac it starts with no EQ. What is already chosen on a Mac stays as it is.
+
 ## 1.10.0 — 2026-12-31
 
 - Speaker EQ comes with one ready-made preset, MacBook Pro Custom (Recommended), in place
