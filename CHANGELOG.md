@@ -1,0 +1,91 @@
+# Changelog
+
+All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a new
+feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
+written afterwards from the project notes; the app itself called all of them 1.0.
+
+## 1.9.0 — 2026-12-31
+
+- A welcome on first launch, then you choose which tools to have. The others lose their
+  tab and do not run, and only the permissions your choices need are asked for. Settings
+  has Choose Features and Show Welcome.
+- The sidebar is grouped under headings, so the list is easier to take in.
+- Speaker EQ keeps its own preset and booster for each sound output (speakers, headphone
+  jack, Bluetooth, USB, HDMI) and switches by itself. An output new to it starts flat.
+- Toolbelt can tell you when a newer version has been released, checking once a day or
+  every 7 days, with a button to get it. Switch it off in Settings.
+- Settings can back up your choices and EQ presets to a file or iCloud Drive, and restore
+  them.
+- The window resizes itself to fit if you change your display's resolution or scaling.
+- The released app carries no testing commands and is harder to take apart.
+
+## 1.8.1 — 2026-12-29
+
+- The author's email address is in About and in Settings, for questions or problems.
+
+## 1.8.0 — 2026-12-28
+
+- A menu bar icon with every tool, quick actions, the background switches and the EQ presets.
+  Switch it off in Settings. While it is there, closing the window does not quit Toolbelt.
+- Middle Click: middle click the trackpad picture to set off a burst of colour that shows
+  it is working.
+- Settings credits each add-on: who makes it, its terms, the version and a link.
+- Toolbelt has a freeware licence, under Settings and in About: free to use and share
+  unchanged, with no warranty.
+
+## 1.7.1 — 2026-12-26
+
+- The Settings gear is a plain icon beside the app's name instead of a block in the corner.
+- "Show Log" lines up with the text above it.
+
+## 1.7.0 — 2026-12-24
+
+- Settings opens from a gear at the foot of the sidebar instead of being one of the tabs.
+- Fixed: in Settings, the permission and add-on states did not line up.
+- The window fits small screens, down to 1024 × 640, and can be made shorter.
+- Settings and the README say which Macs are supported.
+
+## 1.6.0 — 2026-12-22
+
+- New Settings page (⌘,): launch at login, everything that runs in the background,
+  permissions, light or dark, animations, the log and backups.
+- Settings lists the outside programs the tools use and whether each is installed.
+- The sidebar fits every item at the window's smallest size.
+- Version numbers and this changelog, under What's New in Settings.
+
+## 1.5.0 — 2026-12-19
+
+- New look: a colour and header tile for each tool, cards, artwork on empty pages and
+  one-off animations that respect Reduce Motion.
+- Fixed: saving a hosts file into a missing folder asked for an administrator password.
+
+## 1.4.0 — 2026-12-17
+
+- Hosts File tab: view, edit and back up the hosts file.
+- Eject All works in one click and tries three times.
+- Movie Cleanup reads an unlabelled subtitle's language from its words.
+- Fixed: Shortcut Inspector now finds the shortcuts of sandboxed apps such as Maccy.
+
+## 1.3.0 — 2026-12-13
+
+- New tools: Updates, Movie Cleanup, Disk Usage, Downloader and Middle Click.
+- Gatekeeper Cleanup renews permissions that an app update broke.
+- New volume badge and spectrum, coloured sidebar icons, light and dark, a Dock icon
+  while the window is open.
+- Every page resizes with the window, which keeps its size and position.
+
+## 1.2.0 — 2026-12-10
+
+- Output booster, 0 to +12 dB, with its own switch.
+- Speaker EQ retuned to the measured speakers.
+
+## 1.1.0 — 2026-12-07
+
+- Speaker EQ with the iPhone presets, custom presets, a 16 Hz band and MacBook Pro
+  presets.
+
+## 1.0.0 — 2026-12-03
+
+- The first tools: Gatekeeper Cleanup, Permission Auditor, Eject Volumes, Shortcut
+  Inspector, Custom Volume and Karabiner Services.
+- Fixed: the volume could stick at 0%.

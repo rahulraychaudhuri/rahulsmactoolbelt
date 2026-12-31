@@ -1,0 +1,27 @@
+Rahul's Mac Toolbelt — Freeware Licence
+
+Copyright © 2026 Rahul Raychaudhuri. All rights reserved.
+
+1. Use. You may use this app free of charge, at home or at work, on as many Macs as you
+   like.
+
+2. Sharing. You may pass the app on free of charge, as long as it is complete and
+   unchanged and this licence goes with it.
+
+3. What is not allowed. You may not sell the app or charge for it, include it in
+   something that is sold, change it, take it apart or reverse engineer it (except where
+   the law says you may), or present it as your own work.
+
+4. No warranty. The app is provided "as is", with no warranty of any kind. It changes
+   how your Mac behaves: among other things it removes quarantine flags from apps, renews
+   privacy permissions, moves files to the Trash, rewrites movie files and edits the hosts
+   file, according to the tools you use. You use it at your own risk, so keep backups.
+
+5. No liability. To the extent the law allows, the author is not liable for any loss or
+   damage arising from the app or its use, including lost data.
+
+6. Other people's software. Toolbelt can work with apps made by others. They are not part
+   of it, belong to their makers and have their own terms. Their names and marks belong to
+   their owners, who are not connected with this app. They are listed in Settings.
+
+7. End. This licence ends if you break it, and you must then delete the app.
