@@ -4,6 +4,19 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.14.2 — 2027-01-01
+
+- Tables now share the window's width between their columns: short columns are as
+  wide as what is in them and the long ones take the rest. Before, some columns sat
+  mostly empty while others ran off the edge.
+
+## 1.14.1 — 2027-01-01
+
+- The sidebar says what it is reporting, in words under the tool's name (for example
+  "1 update waiting"), instead of a number on its own.
+- Shortcut Inspector names the shortcut a Karabiner rule takes from an app, and calls
+  it "Taken by Karabiner" instead of "Routed".
+
 ## 1.14.0 — 2027-01-01
 
 - Gatekeeper Cleanup and Permission Auditor now say that changing permissions needs System
