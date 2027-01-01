@@ -20,14 +20,14 @@ change your mind at any time in Settings.
 | | Disk Usage | Shows what is filling your disk |
 | | Downloader | Fast, resumable downloads, including web videos |
 | Sound | Custom Volume | A new volume slider with a live visualiser |
-| | Speaker EQ | System-wide equaliser with presets and an output booster |
+| | Audio Equalizer | System-wide equaliser with presets and an output booster |
 | Keyboard & Mouse | Shortcut Inspector | Finds which app uses a keyboard shortcut |
 | | Middle Click | Three or four fingers on the trackpad to middle click |
 | | Karabiner Services | Keeps Karabiner-Elements connected |
 | Network | Hosts File | View, edit and back up the hosts file |
 
 Settings can back up your choices and EQ presets to a file or iCloud Drive and restore them,
-and Speaker EQ keeps separate settings for each sound output.
+and Audio Equalizer keeps separate settings for each sound output.
 
 There is also a menu bar icon, launch at login, and an option to keep Finder's groups
 expanded.
@@ -35,7 +35,7 @@ expanded.
 ## Requirements
 
 - A Mac with Apple silicon (M1 or later). Intel Macs are not supported.
-- macOS 14 or later (14.2 or later for Speaker EQ).
+- macOS 14 or later (14.2 or later for Audio Equalizer).
 - Tried only on a 14-inch M4 Pro MacBook Pro running macOS 27. Other Macs and versions
   should work but have not been tested.
 
@@ -57,7 +57,7 @@ The app asks only for what the tools you choose need:
 | Accessibility | Custom Volume, Middle Click, Finder groups |
 | Input Monitoring | Custom Volume |
 | Full Disk Access | Disk Usage, Permission Auditor, Shortcut Inspector |
-| System Audio Recording | Speaker EQ, the volume visualiser |
+| System Audio Recording | Audio Equalizer, the volume visualiser |
 
 Audio is processed on your Mac and is never recorded or sent anywhere.
 
