@@ -4,6 +4,10 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.18.1 — 2027-01-01
+
+- Audio Equalizer: letting go of a graph dot outside the graph no longer leaves it lit.
+
 ## 1.18.0 — 2027-01-01
 
 - Audio Equalizer: **drag the dots** on the graph, sideways for frequency and up or down for
