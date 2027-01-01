@@ -4,6 +4,17 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.14.0 — 2027-01-01
+
+- Gatekeeper Cleanup and Permission Auditor now say that changing permissions needs System
+  Integrity Protection to be off. Macs come with it on.
+- With it on, broken permissions are listed but not changed: no password is asked for, and
+  the repair and revoke buttons are off. Everything else works as before.
+- A tab now says when a macOS setting or a missing permission is stopping it, and how to fix
+  it, with a button to the right page of System Settings. Middle Click also notices Look up
+  on a three-finger tap, three-finger drag and a trackpad that is ignored while a mouse is
+  connected.
+
 ## 1.13.1 — 2026-12-31
 
 - Mic Mute and Middle Click now notice when the app they replace quits, and take over

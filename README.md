@@ -16,8 +16,8 @@ change your mind later in Settings.
 
 | Group | Tool | What it does |
 |---|---|---|
-| Apps & Privacy | Gatekeeper Cleanup | Stops macOS blocking apps you've downloaded, and fixes permissions that break after an update |
-| | Permission Auditor | Shows what each app is allowed to do, so you can tidy it up |
+| Apps & Privacy | Gatekeeper Cleanup | Stops macOS blocking apps you've downloaded. With System Integrity Protection off, it also fixes permissions that break after an update |
+| | Permission Auditor | Shows what each app is allowed to do. Tidying it up needs System Integrity Protection off |
 | | Updates | App Store, Homebrew and macOS updates on one page |
 | Files & Storage | Eject Volumes | Ejects every drive and network share in one click |
 | | Movie Cleanup | Removes audio and subtitle tracks you don't need, without re-encoding |
@@ -63,6 +63,10 @@ this page.
 - A Mac with Apple silicon (M1 or later). It won't run on Intel Macs.
 - macOS 14 or later (14.2 for the Audio Equalizer).
 
+Changing other apps' permissions only works with **System Integrity Protection** off. That means
+the permission fix in Gatekeeper Cleanup, and repairing or removing in Permission Auditor. Macs
+come with it on. Everything else works either way.
+
 I've only tried it on a 14-inch M4 Pro MacBook Pro running macOS 27. It should work on other
 Macs, but I haven't tested them.
 
@@ -93,8 +97,9 @@ A few tools change how your Mac behaves, so choose them on purpose:
 **I closed the window and it's still running.** Some tools work in the background. Press ⌘Q,
 or choose Quit from the menu bar icon.
 
-**A tool isn't doing anything.** Open Settings and check its permission. If you've only just
-allowed it, quit the app and open it again.
+**A tool isn't doing anything.** If a macOS setting or a missing permission is in the way, its
+tab says so and tells you how to fix it. If you've only just allowed a permission, quit the app
+and open it again.
 
 **My sound is odd or silent.** Switch off the Audio Equalizer, or quit the app.
 
