@@ -20,6 +20,7 @@ change your mind later in Settings.
 | | Permission Auditor | Shows what each app is allowed to do. Tidying it up needs System Integrity Protection off |
 | | Updates | App Store, Homebrew and macOS updates on one page |
 | Files & Storage | Eject Volumes | Ejects every drive and network share in one click |
+| | New File | Adds New File to Finder's right-click menu, and lets you name the file straight away |
 | | Movie Cleanup | Removes audio and subtitle tracks you don't need, without re-encoding |
 | | Disk Usage | Shows what's filling your disk |
 | | Downloader | Faster downloads that carry on after a dropped connection, including web videos |
@@ -43,6 +44,10 @@ Settings can back up your choices and EQ presets to a file or iCloud Drive.
 | Downloader | Mic Mute |
 |---|---|
 | ![Downloader](screenshots/downloader.png) | ![Mic Mute](screenshots/mic-mute.png) |
+
+| New File |
+|---|
+| ![New File](screenshots/new-file.png) |
 
 The volume slider:
 
@@ -76,10 +81,11 @@ It only asks for what the tools you pick need.
 
 | Permission | Used by |
 |---|---|
-| Accessibility | Custom Volume, Middle Click, Finder groups |
+| Accessibility | Custom Volume, Middle Click, New File, Finder groups |
 | Input Monitoring | Custom Volume |
 | Full Disk Access | Disk Usage, Permission Auditor, Shortcut Inspector |
 | System Audio Recording | Audio Equalizer, the volume visualiser |
+| Control Finder (Automation) | New File, to start renaming the new file |
 
 Sound is processed on your Mac. It isn't recorded or sent anywhere.
 

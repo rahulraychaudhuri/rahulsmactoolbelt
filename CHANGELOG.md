@@ -4,6 +4,19 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.16.0 — 2027-01-01
+
+- New File: a new file now starts out ready to be named. It can be switched off on the
+  New File page. The first time, macOS asks whether Toolbelt may control Finder.
+
+## 1.15.0 — 2027-01-01
+
+- New tool, New File: right-click in a Finder window or on the desktop to make a new
+  text, Word, Excel, PowerPoint, HTML, CSS, Python, CSV or JSON file, and more. Each
+  has its own icon in the menu.
+- Add, edit, delete and reorder the formats, and choose or edit the file that new
+  ones are copied from. The menu follows at once.
+
 ## 1.14.2 — 2027-01-01
 
 - Tables now share the window's width between their columns: short columns are as
