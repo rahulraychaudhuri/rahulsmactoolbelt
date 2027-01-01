@@ -4,6 +4,20 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.18.0 — 2027-01-01
+
+- Audio Equalizer: **drag the dots** on the graph, sideways for frequency and up or down for
+  gain. Pinch, or Option-drag, to change Q. The graph now starts at 10 Hz, so every band can
+  be reached.
+- A **live spectrum** of what is playing, shaped by your curve, sits behind the graph. It
+  runs only while the page can be seen.
+- An **output level** bar with a clip light.
+- A **limiter** for every output except the built-in speakers (headphones, Bluetooth, USB,
+  HDMI and so on): it holds back peaks that would clip and adds 5 ms. Sound below full
+  scale passes through unchanged.
+- The built-in speakers get no limiter and no clip light, because macOS already processes
+  them with its own compression and speaker protection after the equaliser.
+
 ## 1.17.0 — 2027-01-01
 
 - Audio Equalizer is now a **parametric** equaliser for your own presets: every band has

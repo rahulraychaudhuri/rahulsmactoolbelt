@@ -25,7 +25,7 @@ change your mind later in Settings.
 | | Disk Usage | Shows what's filling your disk |
 | | Downloader | Faster downloads that carry on after a dropped connection, including web videos |
 | Sound | Custom Volume | A different volume slider, with a visualiser |
-| | Audio Equalizer | A Parametric Audio Equalizer for everything your Mac plays: Apple's presets, or your own with the gain, frequency and Q of every band. Includes a volume booster |
+| | Audio Equalizer | A Parametric Audio Equalizer for everything your Mac plays: Apple's presets, or your own with the gain, frequency and Q of every band, set by typing or by dragging dots over a live spectrum. Includes a volume booster, an output level meter, and a limiter for headphones and other outputs |
 | | Mic Mute | One shortcut mutes your microphone in every app |
 | Keyboard & Mouse | Shortcut Inspector | Finds which app has taken a keyboard shortcut |
 | | Middle Click | Three or four fingers on the trackpad to middle click |
