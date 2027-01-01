@@ -4,6 +4,14 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.17.0 — 2027-01-01
+
+- Audio Equalizer is now a **parametric** equaliser for your own presets: every band has
+  its own frequency and Q as well as its gain. Type them under each slider (125, 2.5k,
+  ↑ and ↓ to nudge, Tab to move along), or pick a band and use the Q slider.
+- **Reset Frequencies & Q** puts the bands back where they were, keeping your gains.
+- Apple's presets and presets you saved before sound exactly as they did: Q starts at 1.4.
+
 ## 1.16.0 — 2027-01-01
 
 - New File: a new file now starts out ready to be named. It can be switched off on the
