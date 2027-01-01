@@ -1,56 +1,74 @@
 # Rahul's Mac Toolbelt
 
-A free set of Mac utilities and macOS tweaks in one app, by Rahul Raychaudhuri, a software
-developer from Trinidad and Tobago. Built with Claude and DeepSeek.
+Hey, I'm Rahul, a software developer from Trinidad and Tobago. This is the app I made for my
+own MacBook, with help from Claude and DeepSeek. It's free, and you might find some of it useful
+too.
 
 **[Download the latest version](https://github.com/rahulraychaudhuri/rahulsmactoolbelt/releases/latest)**
+(Apple silicon, macOS 14 or later)
+
+![The Audio Equalizer page](screenshots/audio-equalizer.png)
 
 ## What's in it
 
-Choose the tools you want on first launch. The others stay out of the way, and you can
-change your mind at any time in Settings.
+You pick the tools you want the first time you open it. The rest stay hidden, and you can
+change your mind later in Settings.
 
 | Group | Tool | What it does |
 |---|---|---|
-| Apps & Privacy | Gatekeeper Cleanup | Removes the "downloaded from the internet" block from apps and repairs their permissions |
-| | Permission Auditor | Shows what apps are allowed to do, and tidies it |
+| Apps & Privacy | Gatekeeper Cleanup | Stops macOS blocking apps you've downloaded, and fixes permissions that break after an update |
+| | Permission Auditor | Shows what each app is allowed to do, so you can tidy it up |
 | | Updates | App Store, Homebrew and macOS updates on one page |
-| Files & Storage | Eject Volumes | Ejects every disk and share in one click |
-| | Movie Cleanup | Removes unwanted audio and subtitle tracks without re-encoding |
-| | Disk Usage | Shows what is filling your disk |
-| | Downloader | Fast, resumable downloads, including web videos |
-| Sound | Custom Volume | A new volume slider with a live visualiser |
-| | Audio Equalizer | System-wide equaliser with presets and an output booster |
-| Keyboard & Mouse | Shortcut Inspector | Finds which app uses a keyboard shortcut |
+| Files & Storage | Eject Volumes | Ejects every drive and network share in one click |
+| | Movie Cleanup | Removes audio and subtitle tracks you don't need, without re-encoding |
+| | Disk Usage | Shows what's filling your disk |
+| | Downloader | Faster downloads that carry on after a dropped connection, including web videos |
+| Sound | Custom Volume | A different volume slider, with a visualiser |
+| | Audio Equalizer | An equaliser for everything your Mac plays, with a volume booster |
+| | Mic Mute | One shortcut mutes your microphone in every app |
+| Keyboard & Mouse | Shortcut Inspector | Finds which app has taken a keyboard shortcut |
 | | Middle Click | Three or four fingers on the trackpad to middle click |
 | | Karabiner Services | Keeps Karabiner-Elements connected |
-| Network | Hosts File | View, edit and back up the hosts file |
+| Network | Hosts File | Edit your hosts file, with a backup every time you save |
 
-Settings can back up your choices and EQ presets to a file or iCloud Drive and restore them,
-and Audio Equalizer keeps separate settings for each sound output.
+It also has a menu bar icon, can open at login, and can keep Finder's groups expanded.
+Settings can back up your choices and EQ presets to a file or iCloud Drive.
 
-There is also a menu bar icon, launch at login, and an option to keep Finder's groups
-expanded.
+## Screenshots
 
-## Requirements
+| Choosing your tools | Movie Cleanup |
+|---|---|
+| ![Choosing tools](screenshots/choose-tools.png) | ![Movie Cleanup](screenshots/movie-cleanup.png) |
 
-- A Mac with Apple silicon (M1 or later). Intel Macs are not supported.
-- macOS 14 or later (14.2 or later for Audio Equalizer).
-- Tried only on a 14-inch M4 Pro MacBook Pro running macOS 27. Other Macs and versions
-  should work but have not been tested.
+| Downloader | Mic Mute |
+|---|---|
+| ![Downloader](screenshots/downloader.png) | ![Mic Mute](screenshots/mic-mute.png) |
+
+The volume slider:
+
+![Custom Volume](screenshots/custom-volume.gif)
 
 ## Installing
 
 1. Download the zip from the latest release and open it.
 2. Drag **Rahul's Mac Toolbelt** into your Applications folder.
-3. Open it. macOS will refuse the first time, because the app is not notarised by Apple.
-4. Go to **System Settings ▸ Privacy & Security**, scroll down, and choose **Open Anyway**.
+3. Open it. macOS will refuse, because the app isn't notarised by Apple.
+4. Go to **System Settings ▸ Privacy & Security**, scroll down and choose **Open Anyway**.
 
-You do this once. Only download the app from this page.
+You may need to do step 4 again when you install a new version. Only download the app from
+this page.
+
+## What you need
+
+- A Mac with Apple silicon (M1 or later). It won't run on Intel Macs.
+- macOS 14 or later (14.2 for the Audio Equalizer).
+
+I've only tried it on a 14-inch M4 Pro MacBook Pro running macOS 27. It should work on other
+Macs, but I haven't tested them.
 
 ## Permissions
 
-The app asks only for what the tools you choose need:
+It only asks for what the tools you pick need.
 
 | Permission | Used by |
 |---|---|
@@ -59,25 +77,61 @@ The app asks only for what the tools you choose need:
 | Full Disk Access | Disk Usage, Permission Auditor, Shortcut Inspector |
 | System Audio Recording | Audio Equalizer, the volume visualiser |
 
-Audio is processed on your Mac and is never recorded or sent anywhere.
-
-## Updates and privacy
-
-The app can ask GitHub once a day, or every 7 days, whether a newer version has been
-released, and offers a button to get it. It sends nothing about you or your Mac, and you
-can switch it off in Settings. Downloader, the update tools and the links you click
-connect to the internet as you would expect.
+Sound is processed on your Mac. It isn't recorded or sent anywhere.
 
 ## Before you use it
 
-Some tools change how your Mac behaves. Gatekeeper Cleanup removes a protection macOS
-puts on downloaded apps, on every scan; only choose it if you trust what you download.
-Movie Cleanup rewrites movie files, and Hosts File edits a system file. Keep backups.
+A few tools change how your Mac behaves, so choose them on purpose:
 
-## Optional add-ons
+- **Gatekeeper Cleanup** removes a protection macOS puts on downloaded apps, every time it
+  scans. Only use it if you trust what you download.
+- **Movie Cleanup** rewrites movie files. The original goes to the Trash.
+- **Hosts File** changes a system file.
 
-Some tools use other people's software, which is not included. Settings shows what is
-installed and who makes it.
+## Questions
+
+**I closed the window and it's still running.** Some tools work in the background. Press ⌘Q,
+or choose Quit from the menu bar icon.
+
+**A tool isn't doing anything.** Open Settings and check its permission. If you've only just
+allowed it, quit the app and open it again.
+
+**My sound is odd or silent.** Switch off the Audio Equalizer, or quit the app.
+
+**My microphone isn't picking anything up.** Check Mic Mute. Quitting the app also unmutes.
+
+**Will it drain my battery or keep my Mac awake?** It's built to sit quietly when it has
+nothing to do. The Downloader has a button that keeps your Mac awake until downloads finish.
+
+**How do I update?** The app checks GitHub once a day or once a week and tells you when
+there's a new version. Download it and drag it over the old one. Your settings stay. You can
+switch the check off.
+
+## Removing it
+
+1. In Settings, switch off **Launch at login**.
+2. Quit the app and move it to the Trash.
+3. To remove your settings too, delete these:
+   - `~/Library/Application Support/Rahul's Mac Toolbelt`
+   - `~/Library/Preferences/local.rahul.MacToolbelt.plist`
+4. Remove it from the lists in **System Settings ▸ Privacy & Security**.
+
+Changes you made with it stay, such as edits to your hosts file.
+
+## Privacy
+
+The update check sends nothing about you or your Mac. Apart from that, the app only goes
+online when you use something that needs it, such as the Downloader, Updates or a link.
+
+## Found a problem?
+
+[Open an issue](https://github.com/rahulraychaudhuri/rahulsmactoolbelt/issues) and say which
+version you have (bottom left of the window) and which macOS. **Show Log** in the same corner
+opens the log. Read it before you attach it, because it can include file names from your Mac.
+
+## Other people's software
+
+Some tools use software that isn't included. Settings shows what you have installed.
 
 | App | Used for | Made by | Terms |
 |---|---|---|---|
@@ -91,7 +145,7 @@ installed and who makes it.
 
 ## Licence
 
-Free to use and to share unchanged; not to be sold, altered or reverse engineered; no
-warranty. See [LICENSE.txt](LICENSE.txt). © 2026 Rahul Raychaudhuri.
+Free to use, and to share unchanged. You can't sell it, change it or reverse engineer it, and
+it comes with no warranty. See [LICENSE.txt](LICENSE.txt). © 2026 Rahul Raychaudhuri.
 
 Contact: rahul721@outlook.com

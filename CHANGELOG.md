@@ -4,6 +4,17 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.13.1 — 2026-12-31
+
+- Mic Mute and Middle Click now notice when the app they replace quits, and take over
+  without Toolbelt being restarted.
+
+## 1.13.0 — 2026-12-31
+
+- New tool under Sound, Mic Mute: turn the microphone off in every app with ⇧⌘W (or a
+  shortcut you choose), a button or the menu bar. A popup says whether it is muted or on,
+  and a red microphone stays in the menu bar while it is muted. It starts switched off.
+
 ## 1.12.0 — 2026-12-31
 
 - Speaker EQ is now called Audio Equalizer. Your presets and settings carry over.
