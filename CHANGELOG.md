@@ -4,6 +4,12 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.20.0 — 2027-01-01
+
+- Audio Equalizer: editing the ready-made **MacBook Pro Custom (Recommended)** preset now makes
+  a copy and changes that instead, as with Apple's presets. The original stays as it was, and
+  can no longer be renamed.
+
 ## 1.19.0 — 2027-01-01
 
 - Audio Equalizer: the ready-made **MacBook Pro Custom (Recommended)** preset can no longer be
