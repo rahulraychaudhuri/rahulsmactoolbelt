@@ -4,6 +4,19 @@ All notable changes to Rahul's Mac Toolbelt. Versions are MAJOR.MINOR.PATCH: a n
 feature or visible change raises MINOR, a fix raises PATCH. Entries up to 1.5.0 were
 written afterwards from the project notes; the app itself called all of them 1.0.
 
+## 1.21.0 — 2027-01-02
+
+- The app now comes as a disk image: open it and drag the app onto Applications.
+- Custom Volume: choose how far each press moves the volume (1% to 10%), and start from
+  silence with a smaller first step (2% to begin with, never more than the step).
+- Custom Volume: at 0% the sound is now fully off. Before, the speakers could still be heard
+  faintly, more so with the output booster.
+- **App Analytics (User Count):** no tracking at all. Nothing about you, your Mac or how you use
+  the app is collected; it only adds one to an anonymous total of users, by fetching a tiny file
+  from GitHub once after you install it and at most once a week. Turn it off in Settings.
+- Audio Equalizer: the output level bar now shades from green through amber to red, so a high
+  level is easy to see.
+
 ## 1.20.0 — 2027-01-01
 
 - Audio Equalizer: editing the ready-made **MacBook Pro Custom (Recommended)** preset now makes

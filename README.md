@@ -55,9 +55,9 @@ The volume slider:
 
 ## Installing
 
-1. Download the zip from the latest release and open it.
-2. Drag **Rahul's Mac Toolbelt** into your Applications folder.
-3. Open it. macOS will refuse, because the app isn't notarised by Apple.
+1. Download the disk image (`.dmg`) from the latest release and open it.
+2. Drag **Rahul's Mac Toolbelt** onto the Applications folder beside it.
+3. Open it from Applications. macOS will refuse, because the app isn't notarised by Apple.
 4. Go to **System Settings ▸ Privacy & Security**, scroll down and choose **Open Anyway**.
 
 You may need to do step 4 again when you install a new version. Only download the app from
@@ -131,8 +131,15 @@ Changes you made with it stay, such as edits to your hosts file.
 
 ## Privacy
 
-The update check sends nothing about you or your Mac. Apart from that, the app only goes
-online when you use something that needs it, such as the Downloader, Updates or a link.
+The update check sends nothing about you or your Mac.
+
+**App Analytics (User Count).** No tracking at all. Nothing about you, your Mac or how you use
+the app is collected; it only adds one to an anonymous total of users. It does that by fetching
+a tiny file from GitHub once after you install it and at most once a week after that, and I only
+see the total. You can turn it off in **Settings ▸ App Analytics (User Count)**.
+
+Apart from those two, the app only goes online when you use something that needs it, such as
+the Downloader, Updates or a link.
 
 ## Found a problem?
 
