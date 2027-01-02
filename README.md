@@ -24,7 +24,7 @@ change your mind later in Settings.
 | | Movie Cleanup | Removes audio and subtitle tracks you don't need, without re-encoding |
 | | Disk Usage | Shows what's filling your disk |
 | | Downloader | Faster downloads that carry on after a dropped connection, including web videos |
-| Sound | Custom Volume | A different volume slider, with a visualiser |
+| Sound | Custom Volume | A different volume slider, with a visualiser. Choose how far each key press moves it, with a smaller first step up from silence |
 | | Audio Equalizer | A Parametric Audio Equalizer for everything your Mac plays: Apple's presets, or your own with the gain, frequency and Q of every band, set by typing or by dragging dots over a live spectrum. Includes a volume booster, an output level meter, and a limiter for headphones and other outputs |
 | | Mic Mute | One shortcut mutes your microphone in every app |
 | Keyboard & Mouse | Shortcut Inspector | Finds which app has taken a keyboard shortcut |
@@ -45,9 +45,9 @@ Settings can back up your choices and EQ presets to a file or iCloud Drive.
 |---|---|
 | ![Downloader](screenshots/downloader.png) | ![Mic Mute](screenshots/mic-mute.png) |
 
-| New File |
-|---|
-| ![New File](screenshots/new-file.png) |
+| New File | Custom Volume |
+|---|---|
+| ![New File](screenshots/new-file.png) | ![Custom Volume settings](screenshots/custom-volume-page.png) |
 
 The volume slider:
 
@@ -57,6 +57,9 @@ The volume slider:
 
 1. Download the disk image (`.dmg`) from the latest release and open it.
 2. Drag **Rahul's Mac Toolbelt** onto the Applications folder beside it.
+
+   <img src="screenshots/installer.png" width="520" alt="The disk image: drag the app onto Applications">
+
 3. Open it from Applications. macOS will refuse, because the app isn't notarised by Apple.
 4. Go to **System Settings ▸ Privacy & Security**, scroll down and choose **Open Anyway**.
 
